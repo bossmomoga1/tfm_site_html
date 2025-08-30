@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>แหล่งข้อมูล - TFM New Joiner Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <style>
+      .group:hover .group-hover\:translate-x-1 {
+        transform: translateX(0.25rem);
+      }
+      .group:hover .group-hover\:-translate-y-2 {
+          transform: translateY(-0.5rem);
+      }
+      .group:hover .group-hover\:underline {
+          text-decoration: underline;
+      }
+      .group:hover .group-hover\:bg-tfm-orange {
+        background-color: #F37021;
+      }
+       .group:hover .group-hover\:rotate-180 {
+        transform: rotate(180deg);
+      }
+      .group:hover .group-hover\:opacity-100 {
+        opacity: 1;
+      }
+      .group:hover .group-hover\:visible {
+        visibility: visible;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'tfm-blue': '#003B71',
+              'tfm-orange': '#F37021',
+              'tfm-accent': '#e74c3c',
+              'tfm-light': '#ecf0f1',
+              'tfm-dark': '#2c3e50',
+              'tfm-success': '#2ecc71',
+            },
+            fontFamily: {
+              sans: ['Kanit', 'sans-serif'],
+            },
+            keyframes: {
+              'fade-in-down': {
+                '0%': {
+                  opacity: '0',
+                  transform: 'translateY(-10px)'
+                },
+                '100%': {
+                  opacity: '1',
+                  transform: 'translateY(0)'
+                },
+              }
+            },
+            animation: {
+              'fade-in-down': 'fade-in-down 0.3s ease-out'
+            }
+          },
+        },
+      }
+    </script>
+</head>
+  <body class="bg-gray-50 text-gray-800 font-sans">
+    <div id="root">
+        <div class="flex flex-col min-h-screen bg-white">
+             <!-- Header -->
+            <header class="bg-white text-tfm-blue p-4 fixed w-full top-0 z-50 shadow-lg">
+                <div class="container mx-auto flex justify-between items-center">
+                    <a href="index.html" class="h-12">
+                        <img src="https://www.thaiunion.com/storage/uploads/logo/tu-logo-2023-blue.svg" alt="TFM Logo" class="h-full">
+                    </a>
+                    <nav class="hidden md:flex items-center space-x-8 font-semibold">
+                         <a href="index.html" class="nav-link-desktop hover:text-tfm-orange transition-colors duration-300 pb-1 border-b-2 border-transparent hover:border-tfm-orange">หน้าแรก</a>
+                         <a href="index.html#about" class="nav-link-desktop hover:text-tfm-orange transition-colors duration-300 pb-1 border-b-2 border-transparent hover:border-tfm-orange">เกี่ยวกับ TFM</a>
+                         <a href="plan.html" class="nav-link-desktop hover:text-tfm-orange transition-colors duration-300 pb-1 border-b-2 border-transparent hover:border-tfm-orange">แผน 90 วัน</a>
+                         <a href="products.html" class="nav-link-desktop hover:text-tfm-orange transition-colors duration-300 pb-1 border-b-2 border-transparent hover:border-tfm-orange">ผลิตภัณฑ์</a>
+                        <div class="relative group">
+                            <a href="benefits.html" class="nav-link-desktop flex items-center space-x-2 cursor-pointer hover:text-tfm-orange transition-colors duration-300 pb-1 border-b-2 border-transparent hover:border-tfm-orange">
+                                <span>สวัสดิการ</span>
+                                <i class="fas fa-chevron-down text-xs transition-transform duration-300 group-hover:rotate-180"></i>
+                            </a>
+                            <div class="absolute top-full left-1/2 -translate-x-1/2 mt-4 w-60 bg-white rounded-lg shadow-2xl py-2 z-50 border border-gray-100 opacity-0 group-hover:opacity-100 invisible group-hover:visible transition-all duration-300 animate-fade-in-down">
+                                <div class="absolute bottom-full left-1/2 -translate-x-1/2 w-4 h-2 overflow-hidden">
+                                    <div class="w-4 h-4 bg-white transform rotate-45 origin-bottom-left border-t border-l border-gray-100"></div>
+                                </div>
+                                <ul>
+                                    <li><a href="benefits.html" class="block w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-tfm-orange hover:text-white transition-colors duration-200">เงินโบนัส</a></li>
+                                    <li><a href="benefits.html" class="block w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-tfm-orange hover:text-white transition-colors duration-200">กองทุนสำรองเลี้ยงชีพ</a></li>
+                                    <li><a href="benefits.html" class="block w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-tfm-orange hover:text-white transition-colors duration-200">ค่ารักษาพยาบาล (OPD)</a></li>
+                                    <li><a href="benefits.html" class="block w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-tfm-orange hover:text-white transition-colors duration-200">ประกันชีวิตและอุบัติเหตุ</a></li>
+                                    <li><a href="benefits.html" class="block w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-tfm-orange hover:text-white transition-colors duration-200">รถรับส่งพนักงาน</a></li>
+                                    <li><a href="benefits.html" class="block w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-tfm-orange hover:text-white transition-colors duration-200">ชุดฟอร์มพนักงาน</a></li>
+                                    <li><a href="benefits.html" class="block w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-tfm-orange hover:text-white transition-colors duration-200">ลาศึกษาต่อ</a></li>
+                                    <li><a href="benefits.html" class="block w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-tfm-orange hover:text-white transition-colors duration-200">เงินช่วยเหลือกรณีต่างๆ</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                         <a href="quality.html" class="nav-link-desktop hover:text-tfm-orange transition-colors duration-300 pb-1 border-b-2 border-transparent hover:border-tfm-orange">มาตรฐานคุณภาพ</a>
+                         <a href="resources.html" class="nav-link-desktop hover:text-tfm-orange transition-colors duration-300 pb-1 border-b-2 border-transparent hover:border-tfm-orange">แหล่งข้อมูล</a>
+                         <a href="index.html#support" class="nav-link-desktop hover:text-tfm-orange transition-colors duration-300 pb-1 border-b-2 border-transparent hover:border-tfm-orange">ติดต่อเรา</a>
+                    </nav>
+                    <div class="md:hidden">
+                        <button id="mobile-menu-button" class="focus:outline-none text-tfm-blue">
+                            <i class="fas fa-bars text-2xl"></i>
+                        </button>
+                    </div>
+                </div>
+                <!-- Mobile Menu -->
+                <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white shadow-lg border-t border-gray-200 max-h-[calc(100vh-70px)] overflow-y-auto">
+                   <nav class="flex flex-col items-center p-4">
+                        <div class="w-full text-center border-b border-gray-100 last:border-b-0">
+                            <a href="index.html" class="nav-link-mobile block w-full hover:text-tfm-orange transition-colors duration-300 text-lg font-semibold py-3 px-4">หน้าแรก</a>
+                        </div>
+                        <div class="w-full text-center border-b border-gray-100 last:border-b-0">
+                            <a href="index.html#about" class="nav-link-mobile block w-full hover:text-tfm-orange transition-colors duration-300 text-lg font-semibold py-3 px-4">เกี่ยวกับ TFM</a>
+                        </div>
+                        <div class="w-full text-center border-b border-gray-100 last:border-b-0">
+                            <a href="plan.html" class="nav-link-mobile block w-full hover:text-tfm-orange transition-colors duration-300 text-lg font-semibold py-3 px-4">แผน 90 วัน</a>
+                        </div>
+                        <div class="w-full text-center border-b border-gray-100 last:border-b-0">
+                            <a href="products.html" class="nav-link-mobile block w-full hover:text-tfm-orange transition-colors duration-300 text-lg font-semibold py-3 px-4">ผลิตภัณฑ์</a>
+                        </div>
+                         <div class="w-full text-center border-b border-gray-100 last:border-b-0 mobile-submenu-container">
+                            <button class="mobile-submenu-button w-full flex justify-between items-center hover:text-tfm-orange transition-colors duration-300 text-lg font-semibold py-3 px-4">
+                                <span>สวัสดิการ</span>
+                                <i class="fas fa-chevron-down text-sm transition-transform duration-300"></i>
+                            </button>
+                            <div class="mobile-submenu-content overflow-hidden transition-all duration-500 ease-in-out max-h-0">
+                                <div class="bg-slate-50 py-2 flex flex-col items-center space-y-2">
+                                    <a href="benefits.html" class="hover:text-tfm-orange transition-colors duration-300 text-base font-medium py-1">เงินโบนัส</a>
+                                    <a href="benefits.html" class="hover:text-tfm-orange transition-colors duration-300 text-base font-medium py-1">กองทุนสำรองเลี้ยงชีพ</a>
+                                    <a href="benefits.html" class="hover:text-tfm-orange transition-colors duration-300 text-base font-medium py-1">ค่ารักษาพยาบาล (OPD)</a>
+                                    <a href="benefits.html" class="hover:text-tfm-orange transition-colors duration-300 text-base font-medium py-1">ประกันชีวิตและอุบัติเหตุ</a>
+                                    <a href="benefits.html" class="hover:text-tfm-orange transition-colors duration-300 text-base font-medium py-1">รถรับส่งพนักงาน</a>
+                                    <a href="benefits.html" class="hover:text-tfm-orange transition-colors duration-300 text-base font-medium py-1">ชุดฟอร์มพนักงาน</a>
+                                    <a href="benefits.html" class="hover:text-tfm-orange transition-colors duration-300 text-base font-medium py-1">ลาศึกษาต่อ</a>
+                                    <a href="benefits.html" class="hover:text-tfm-orange transition-colors duration-300 text-base font-medium py-1">เงินช่วยเหลือกรณีต่างๆ</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full text-center border-b border-gray-100 last:border-b-0">
+                             <a href="quality.html" class="nav-link-mobile block w-full hover:text-tfm-orange transition-colors duration-300 text-lg font-semibold py-3 px-4">มาตรฐานคุณภาพ</a>
+                        </div>
+                        <div class="w-full text-center border-b border-gray-100 last:border-b-0">
+                             <a href="resources.html" class="nav-link-mobile block w-full hover:text-tfm-orange transition-colors duration-300 text-lg font-semibold py-3 px-4">แหล่งข้อมูล</a>
+                        </div>
+                        <div class="w-full text-center border-b border-gray-100 last:border-b-0">
+                            <a href="index.html#support" class="nav-link-mobile block w-full hover:text-tfm-orange transition-colors duration-300 text-lg font-semibold py-3 px-4">ติดต่อเรา</a>
+                        </div>
+                   </nav>
+                </div>
+            </header>
+            <main id="resources-page-container" class="mt-20 flex-grow">
+                <section id="resources" class="container mx-auto px-4 py-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-4xl font-bold text-tfm-blue">แหล่งข้อมูลและคำถามที่พบบ่อย</h2>
+                        <div class="inline-block w-24 border-b-4 border-tfm-orange mt-4"></div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col border-b-4 border-tfm-blue">
+                            <div class="flex items-center mb-4"><i class="fas fa-users text-3xl text-tfm-orange w-10 text-center"></i><h3 class="text-xl font-bold text-tfm-blue ml-3">ระบบ eUnite (ESS)</h3></div>
+                            <p class="text-gray-600 mb-4 flex-grow">เข้าสู่ระบบ Employee Self-Service สำหรับการจัดการข้อมูลส่วนตัว, การลา, และสวัสดิการต่างๆ</p>
+                            <a href="https://signin.eunite.com" target="_blank" rel="noopener noreferrer" class="mt-auto block bg-tfm-orange text-white text-center font-bold py-2 px-4 rounded-md hover:bg-orange-600 transition-colors duration-300">เข้าสู่ระบบ eUnite</a>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col border-b-4 border-tfm-blue">
+                            <div class="flex items-center mb-4"><i class="fab fa-line text-3xl text-tfm-orange w-10 text-center"></i><h3 class="text-xl font-bold text-tfm-blue ml-3">LINE: HRIS-TU</h3></div>
+                            <p class="text-gray-600 mb-4 flex-grow">สแกน QR Code เพื่อสอบถามปัญหาการใช้งานระบบต่างๆ กับฝ่ายบุคคล</p>
+                            <a href="https://qr-official.line.me/sid/M/283smnpp.png" target="_blank" rel="noopener noreferrer" class="mt-auto block bg-tfm-orange text-white text-center font-bold py-2 px-4 rounded-md hover:bg-orange-600 transition-colors duration-300">ดู QR Code</a>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col border-b-4 border-tfm-blue">
+                            <div class="flex items-center mb-4"><i class="fas fa-laptop-code text-3xl text-tfm-orange w-10 text-center"></i><h3 class="text-xl font-bold text-tfm-blue ml-3">ศูนย์ช่วยเหลือ IT</h3></div>
+                            <p class="text-gray-600 mb-4 flex-grow">คู่มือการใช้งานระบบต่างๆ และช่องทางการติดต่อฝ่าย IT Support</p>
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="mt-auto block bg-tfm-orange text-white text-center font-bold py-2 px-4 rounded-md hover:bg-orange-600 transition-colors duration-300">ติดต่อ IT</a>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col border-b-4 border-tfm-blue">
+                            <div class="flex items-center mb-4"><i class="fas fa-shield-alt text-3xl text-tfm-orange w-10 text-center"></i><h3 class="text-xl font-bold text-tfm-blue ml-3">คู่มือสวัสดิการ</h3></div>
+                            <p class="text-gray-600 mb-4 flex-grow">ข้อมูลรายละเอียดเกี่ยวกับสวัสดิการทั้งหมดของพนักงาน</p>
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="mt-auto block bg-tfm-orange text-white text-center font-bold py-2 px-4 rounded-md hover:bg-orange-600 transition-colors duration-300">อ่านคู่มือ</a>
+                        </div>
+                    </div>
+                    <div class="bg-white mt-16 max-w-4xl mx-auto">
+                         <div class="space-y-4">
+                            <div class="faq-item border-b border-gray-200">
+                                <button class="faq-button w-full flex justify-between items-center text-left py-4 px-2 hover:bg-gray-50 focus:outline-none" aria-expanded="false">
+                                    <span class="font-semibold text-lg text-tfm-blue">การแต่งกายที่ถูกต้องเป็นอย่างไร?</span>
+                                    <span class="faq-icon text-xl text-tfm-orange"><i class="fas fa-chevron-down transition-transform duration-300"></i></span>
+                                </button>
+                                <div class="faq-content overflow-hidden transition-all duration-500 ease-in-out max-h-0">
+                                    <div class="p-4 bg-gray-50 text-gray-700"><p>การแต่งกายที่ถูกต้องคือ เสื้อโปโล/คอปก, กางเกงสแล็ค, และรองเท้าผ้าใบ/หุ้มส้น ห้ามใส่เสื้อยืดไม่มีปก, กางเกงยีนส์, รองเท้าแตะ หรือเครื่องประดับ</p></div>
+                                </div>
+                            </div>
+                             <div class="faq-item border-b border-gray-200">
+                                <button class="faq-button w-full flex justify-between items-center text-left py-4 px-2 hover:bg-gray-50 focus:outline-none" aria-expanded="false">
+                                    <span class="font-semibold text-lg text-tfm-blue">การลงเวลาทำงานทำอย่างไร?</span>
+                                    <span class="faq-icon text-xl text-tfm-orange"><i class="fas fa-chevron-down transition-transform duration-300"></i></span>
+                                </button>
+                                <div class="faq-content overflow-hidden transition-all duration-500 ease-in-out max-h-0">
+                                    <div class="p-4 bg-gray-50 text-gray-700"><p>พนักงานทุกคนต้องสแกนหน้าก่อนเข้างานและหลังเลิกงานทุกครั้ง หากสแกนไม่ผ่าน ต้องทำเรื่องขอรับรองเวลาในระบบ Eunite หรือติดต่อฝ่าย HR ทันที</p></div>
+                                </div>
+                            </div>
+                             <div class="faq-item border-b border-gray-200">
+                                <button class="faq-button w-full flex justify-between items-center text-left py-4 px-2 hover:bg-gray-50 focus:outline-none" aria-expanded="false">
+                                    <span class="font-semibold text-lg text-tfm-blue">เวลาทำงานและเวลาพักเป็นช่วงไหน?</span>
+                                    <span class="faq-icon text-xl text-tfm-orange"><i class="fas fa-chevron-down transition-transform duration-300"></i></span>
+                                </button>
+                                <div class="faq-content overflow-hidden transition-all duration-500 ease-in-out max-h-0">
+                                    <div class="p-4 bg-gray-50 text-gray-700"><p>เวลาทำงานปกติคือ 07:00-16:00 น. หรือ 08:00-17:00 น. โดยมีเวลาพัก 1 ชั่วโมงระหว่าง 12:00-13:00 น. สำหรับพนักงานส่วนสำนักงาน</p></div>
+                                </div>
+                            </div>
+                            <div class="faq-item border-b border-gray-200">
+                                <button class="faq-button w-full flex justify-between items-center text-left py-4 px-2 hover:bg-gray-50 focus:outline-none" aria-expanded="false">
+                                    <span class="font-semibold text-lg text-tfm-blue">สิทธิวันหยุดพักผ่อนประจำปี (ลาพักร้อน) มีกี่วัน?</span>
+                                    <span class="faq-icon text-xl text-tfm-orange"><i class="fas fa-chevron-down transition-transform duration-300"></i></span>
+                                </button>
+                                <div class="faq-content overflow-hidden transition-all duration-500 ease-in-out max-h-0">
+                                    <div class="p-4 bg-gray-50 text-gray-700"><p>พนักงานที่ผ่านการทดลองงานมีสิทธิลาพักร้อน 6 วันต่อปี และจะเพิ่มขึ้นตามอายุงาน โดยสูงสุด 10 วันต่อปี</p></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+            <!-- Footer -->
+            <footer class="bg-tfm-blue text-gray-300 py-12">
+                <div class="container mx-auto px-4">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                        <div>
+                            <h3 class="text-xl font-bold text-white mb-4">Thai Union Feedmill</h3>
+                            <p class="text-gray-400">สนับสนุนการเดินทางสู่ความสำเร็จของคุณที่ TFM</p>
+                            <div class="flex justify-center md:justify-start space-x-4 mt-4">
+                                <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-tfm-orange transition-colors"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-tfm-orange transition-colors"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-tfm-orange transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white mb-4">ลิงก์ด่วน</h3>
+                            <ul class="space-y-2">
+                                <li><a href="index.html" class="hover:text-tfm-orange transition-colors">หน้าแรก</a></li>
+                                <li><a href="index.html#about" class="hover:text-tfm-orange transition-colors">เกี่ยวกับ TFM</a></li>
+                                <li><a href="plan.html" class="hover:text-tfm-orange transition-colors">แผน 90 วัน</a></li>
+                                <li><a href="products.html" class="hover:text-tfm-orange transition-colors">ผลิตภัณฑ์</a></li>
+                                 <li><a href="benefits.html" class="hover:text-tfm-orange transition-colors">สวัสดิการ</a></li>
+                                <li><a href="index.html#support" class="hover:text-tfm-orange transition-colors">ติดต่อเรา</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white mb-4">ติดต่อ</h3>
+                            <ul class="space-y-2 text-gray-400">
+                                <li><i class="fas fa-map-marker-alt mr-2"></i>สำนักงานใหญ่ (มหาชัย): 89/1 หมู่ 2 ต.กาหลง อ.เมือง จ.สมุทรสาคร</li>
+                                 <li><i class="fas fa-phone-alt mr-2"></i>โทร: 03-4417-222</li>
+                                <li><i class="fas fa-envelope mr-2"></i>อีเมล: hr@tfm.co.th</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="text-center text-gray-500 pt-8 mt-8 border-t border-gray-700">
+                        <p>&copy; 2024 Thai Union Feedmill PCL. สงวนลิขสิทธิ์</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <script>
+       document.addEventListener('DOMContentLoaded', () => {
+          // --- Common Header Logic ---
+          const mobileMenuButton = document.getElementById('mobile-menu-button');
+          const mobileMenu = document.getElementById('mobile-menu');
+          
+          if (mobileMenuButton && mobileMenu) {
+              mobileMenuButton.addEventListener('click', () => {
+                  mobileMenu.classList.toggle('hidden');
+                  const isHidden = mobileMenu.classList.contains('hidden');
+                  mobileMenuButton.innerHTML = isHidden ? '<i class="fas fa-bars text-2xl"></i>' : '<i class="fas fa-times text-2xl"></i>';
+              });
+          }
+
+          const mobileSubmenuButton = document.querySelector('.mobile-submenu-button');
+          if (mobileSubmenuButton) {
+              mobileSubmenuButton.addEventListener('click', () => {
+                  const submenuContent = document.querySelector('.mobile-submenu-content');
+                  const icon = mobileSubmenuButton.querySelector('i');
+                  if (submenuContent.classList.contains('max-h-0')) {
+                      submenuContent.classList.remove('max-h-0');
+                      submenuContent.classList.add('max-h-96');
+                      icon.classList.add('rotate-180');
+                  } else {
+                      submenuContent.classList.add('max-h-0');
+                      submenuContent.classList.remove('max-h-96');
+                      icon.classList.remove('rotate-180');
+                  }
+              });
+          }
+          
+          // --- Resources Page Specific Logic ---
+          const resourcesPage = document.getElementById('resources-page-container');
+          if (resourcesPage) {
+              const faqItems = document.querySelectorAll('.faq-item');
+              faqItems.forEach(item => {
+                  const button = item.querySelector('.faq-button');
+                  const content = item.querySelector('.faq-content');
+                  const icon = item.querySelector('.faq-icon i');
+
+                  if (button && content && icon) {
+                       button.addEventListener('click', () => {
+                          const isOpen = !content.classList.contains('max-h-0');
+                          if (isOpen) {
+                              content.classList.add('max-h-0');
+                              icon.classList.remove('rotate-180');
+                          } else {
+                              content.classList.remove('max-h-0');
+                              icon.classList.add('rotate-180');
+                          }
+                      });
+                  }
+              });
+          }
+       });
+    </script>
+  </body>
+</html>
